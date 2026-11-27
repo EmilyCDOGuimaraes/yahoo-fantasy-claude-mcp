@@ -11,6 +11,18 @@ The code isn't mine. It's Matt Spilchen's open-source [yahoo_fantasy_mcp](https:
 - Read-only on purpose. Claude can look at rosters, free agents and matchups, but it can't add, drop or change a lineup. I make every move myself.
 - My login file stays on my computer and isn't in this repo.
 
+## The main decision
+
+There was a faster option: a hosted connector that would have worked straight away. I chose to build and run it locally on my Mac instead, and to request Yahoo's developer approval at the same time rather than wait for it.
+
+Why:
+
+- **I wanted to understand how it works,** not just use something someone else runs.
+- **My Yahoo login stays on my own computer,** and I decide what the tool can and can't do (read-only).
+- **I didn't want to take the shortcut.** The easy route would have worked, but I wouldn't have learned anything from it.
+
+The trade-off was time. I'm still waiting on Yahoo's approval, but everything else was built and tested while I waited, so nothing sat idle.
+
 ## What went wrong
 
 The first projects I tried only really worked for football, so I switched to this one because it handles hockey and baseball.
