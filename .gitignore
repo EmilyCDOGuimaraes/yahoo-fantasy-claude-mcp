@@ -135,3 +135,6 @@ oauth2.json
 token.json
 .mcp.json
 opencode.json
+
+oauth2.json
+.venv/
