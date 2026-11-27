@@ -1,6 +1,6 @@
 # How I planned it
 
-I'm studying project management (PRINCE2), so I used a light version of it here to stay on track. It's a one-person hobby project, so I kept it simple.
+I'm PRINCE2 Foundation and Agile Project Management (CPAPM) certified, so I used a light mix of both here: PRINCE2-style planning and a problems log, and MoSCoW prioritisation (Must / Should / Could / Won't) from Agile. It's a one-person hobby project, so I kept it simple.
 
 ## Goal
 
