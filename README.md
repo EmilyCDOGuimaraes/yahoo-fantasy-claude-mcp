@@ -1,4 +1,19 @@
-# Yahoo Fantasy MCP Server
+# Yahoo Fantasy + Claude
+
+I'm Emily. I'm not a developer, but I wanted Claude to read my Yahoo fantasy hockey and baseball leagues directly instead of me sending roster screenshots every day. So I took an open-source project, set it up on my Mac and connected it to Claude Desktop.
+
+**Start here:**
+- [The case study](PORTFOLIO_CASE_STUDY.md): what I built, what went wrong, and what I'd do differently
+- [How I planned it](docs/01-project-brief.md)
+- [Problems and fixes](docs/02-raid-log.md)
+- [The prompts I use](docs/03-prompt-playbook.md)
+
+**Credit:** the code in this repo is Matt Spilchen's [yahoo_fantasy_mcp](https://github.com/spilchen/yahoo_fantasy_mcp), used under its MIT licence. My part is the setup, the way I use it, and the write-up. His original technical README is below for anyone who wants to run it.
+
+---
+
+## Technical setup (from the original project)
+
 
 A Model Context Protocol (MCP) server that provides access to Yahoo Fantasy Sports data. This server acts as a front-end for the [yahoo_fantasy_api](https://github.com/spilchen/yahoo_fantasy_api) library, allowing AI assistants and other MCP clients to query fantasy league information.
 
@@ -21,8 +36,8 @@ pip install yahoo-fantasy-mcp
 ### From Source
 
 ```bash
-git clone https://github.com/yourusername/yahoo_fantasy_mcp.git
-cd yahoo_fantasy_mcp
+git clone https://github.com/EmilyCDOGuimaraes/yahoo-fantasy-claude-mcp.git
+cd yahoo-fantasy-claude-mcp
 pip install -e .
 ```
 
@@ -273,8 +288,8 @@ The MCP server exposes the following tools for read-only access to Yahoo Fantasy
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/yahoo_fantasy_mcp.git
-cd yahoo_fantasy_mcp
+git clone https://github.com/EmilyCDOGuimaraes/yahoo-fantasy-claude-mcp.git
+cd yahoo-fantasy-claude-mcp
 
 # Install development dependencies
 pip install -e ".[dev]"
