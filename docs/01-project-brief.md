@@ -1,11 +1,18 @@
-# Project Brief: AI Fantasy Sports Assistant
+# How I planned it
 
-- Role: Product Owner & Technical Project Manager
-- Approach: PRINCE2 Agile (Stage tolerances + iterative sprint delivery)
-- Cost: £0 / €0 (local macOS execution)
+I'm studying project management (PRINCE2), so I used a light version of it here to stay on track. It's a one-person hobby project, so I kept it simple.
 
-## MoSCoW Scope
-- Must Have: Local macOS MCP deployment, Yahoo OAuth 2.0 auto-refresh, multi-league setup (`nhl` + `mlb`).
-- Should Have: Weekly NHL waiver and off-night schedule prompts.
-- Could Have: Off-season MLB watchlist and Spring Training tracking.
-- Won't Have: Automated roster write actions.
+## Goal
+
+Let Claude read my Yahoo fantasy leagues so I can get roster advice without sending screenshots.
+
+## What was in and out
+
+- **Must have:** runs on my Mac, Yahoo login renews itself, works for my NHL and MLB leagues.
+- **Should have:** a weekly hockey check (goalie starts, injuries, empty slots, then waiver pickups).
+- **Could have:** baseball off-season tracking for my draft.
+- **Won't have:** anything that changes my roster. I didn't want a tool making moves on my behalf.
+
+## Cost
+
+Free. It all runs on my own laptop.

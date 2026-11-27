@@ -1,7 +1,9 @@
-# Analytical Prompt Playbook
+# The prompts I use
 
-## 1. Weekly NHL Roster & Waiver Audit
-Review my active roster, league scoring categories, and current matchup across my connected Yahoo NHL leagues. Flag injured (IR/DTD) or cold players, then check available free agents prioritizing NHL off-nights (Mon/Wed/Fri/Sun). Output a ranked Top 5 add/drop table.
+## Weekly hockey check
 
-## 2. Off-Season MLB Draft Prep
-Track notable MLB off-season trades, signings, Spring Training battles, and injury recoveries. Categorize targets into Early-Round Anchors, Mid-Round Breakouts, and Late-Round Sleepers for 5x5 categories.
+> Look at my roster, my league's scoring categories and this week's matchup. Check in this order: goalie starts (I need 3 this week), injured or non-playing players in my active slots, empty slots on the busiest game nights using this week's real NHL schedule, and then the best waiver pickups. Give me one thing to do at a time, the most urgent first.
+
+## Baseball draft prep
+
+> Keep track of MLB off-season trades, signings, Spring Training position battles and players coming back from injury. Sort the players worth targeting into early-round anchors, mid-round breakouts and late-round sleepers for standard 5x5 scoring.

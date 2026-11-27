@@ -1,5 +1,11 @@
-# RAID Log & Lessons Learned
+# Problems and fixes
 
-- R-01 (Risk): Hardcoded NFL endpoints in open-source MCP repos. Mitigation: Selected `spilchen/yahoo_fantasy_mcp` for native NHL/MLB support.
-- R-02 (Risk): 60-minute Yahoo OAuth token expiry. Mitigation: Verified automated `refresh_token` flow locally.
-- I-01 (Issue): Yahoo gated self-serve Fantasy API v2 apps (`403 Forbidden`). Resolution: Submitted single-user access request to Yahoo Sports Developer Support while completing local architecture and UAT in parallel.
+A short log of what got in the way and what I did about it.
+
+**Football-only code.** The first projects I looked at were built around NFL leagues. I switched to Matt Spilchen's version because it handles NHL and MLB.
+
+**Hour-long logins.** Yahoo's access only lasts 60 minutes. I tested that it renews automatically, so it doesn't stop working halfway through a week.
+
+**Yahoo blocked new apps (403 error).** Yahoo stopped letting people create new fantasy apps on their own. I emailed their developer support to ask for access for just my account and kept setting up the rest in the meantime. As of late November 2026 I'm still waiting. Yahoo says approval takes one to two weeks.
+
+**Lesson from the season.** My losing streak in one league came from missing the weekly minimum of three goalie starts, which forfeits every goalie category. It wasn't my players. That's why the weekly check now starts with goalies.
